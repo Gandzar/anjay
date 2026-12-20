@@ -1,0 +1,18 @@
+# build output
+app/build/
+app/dist/
+dist/
+dist-release/
+build/
+build-logs/
+.gradle/
+.kotlin/
+local.properties
+.idea/
+*.iml
+*.apk
+*.aab
+*.log
+# keystore dibuat otomatis oleh CI / jangan di-commit
+*.jks
+*.keystore
