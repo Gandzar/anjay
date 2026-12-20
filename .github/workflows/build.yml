@@ -128,7 +128,7 @@ jobs:
       - name: Build Release APK
         shell: bash
         run: |
-          gradle :app:assembleRelease -x lintVitalAnalyzeRelease -x lintVitalReportRelease \
+          gradle :app:assembleRelease \
             --no-daemon $GRADLE_FLAGS 2>&1 | tee "$LOG_DIR/04-build-release.log"
 
       # Selalu jalan: tulis ringkasan error + annotation ke baris kode.
